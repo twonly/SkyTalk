@@ -1,0 +1,9 @@
+.build/
+.DS_Store
+*.zip
+*.wav
+*.key
+.env*
+recent.json
+*.p12
+*.mobileprovision
